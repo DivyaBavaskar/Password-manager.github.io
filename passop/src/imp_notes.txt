@@ -1,0 +1,36 @@
+first create folder name= "ABC"
+now open terminal & give commands......
+
+ npm create vite@latest
+ app name : passop
+ React
+ Javasript
+
+
+
+  cd passop
+  npm install
+  npm run dev
+
+  code.
+
+  ->   npm install tailwindcss @tailwindcss/vite
+
+  -> vite.config.js 
+  (now add)        import tailwindcss from '@tailwindcss/vite'
+
+  also add tailwind inside plug : 
+
+  export default defineConfig({
+  plugins: [react(),tailwindcss(),],
+})
+
+npm run dev 
+
+src>components>Navbar.jsx    create this folder .
+src>components>Manager.jsx    create this folder .
+
+https://bg.ibelick.com/  -----> for tailwind background
+https://tailblocks.cc/  -------> for header/footer design code..
+
+
